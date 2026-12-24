@@ -180,8 +180,6 @@ The project contains four Power BI dashboard pages. The sections below document 
 **Screenshot**
 <img width="1172" height="675" alt="Dashboard 4" src="https://github.com/user-attachments/assets/9da29f66-e031-4d52-b22c-693a5e1e8d53" />
 
-> **Adding screenshots:** Export each report page from Power BI as a PNG image. Create an `assets` folder in the repository and save each image using the exact filename shown above. GitHub will then render the images in this README.
-
 ---
 
 ## Key Outcomes
@@ -217,9 +215,6 @@ cosmetics-product-and-ingredient-intelligence-analytics/
     └── Cosmetics Product And Ingredient Intelligence Analytics.pdf
 
 ```
-
-*The folder structure is a recommended GitHub layout. Add the corresponding data, SQL scripts, Power BI file, and screenshot assets if you intend to publish them.*
-
 ## How to Use
 
 1. Clone or download this GitHub repository.
