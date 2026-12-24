@@ -200,8 +200,8 @@ Use the following structure when publishing the project to GitHub:
 cosmetics-product-and-ingredient-intelligence-analytics/
 │
 ├── dataset/
-│   ├── raw_data/
-│   └── cleaned_data/
+│   ├── raw_data
+│   └── cleaned_data
 ├── sql/
 │   └── cosmetics analysis.sql
 ├── powerbi/
@@ -211,8 +211,9 @@ cosmetics-product-and-ingredient-intelligence-analytics/
 │   ├── dashboard-2-product-and-brand-performance.png
 │   ├── dashboard-3-chemical-composition-and-ingredient-analysis.png
 │   └── dashboard-4-product-reporting-and-lifecycle-trends.png
-└── documentation/
-    └── Cosmetics Product And Ingredient Intelligence Analytics.pdf
+├── documentation/
+│   └── Cosmetics Product And Ingredient Intelligence Analytics.pdf
+└── README.md
 
 ```
 ## How to Use
