@@ -1,0 +1,2 @@
+CREATE DATABASE cosmetics_analysisDB;
+USE cosmetics_analysisDB;
