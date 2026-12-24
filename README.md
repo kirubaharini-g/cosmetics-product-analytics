@@ -102,7 +102,7 @@ The project contains four Power BI dashboard pages. The sections below document 
 
 **Screenshot**
 
-C:\Users\gkeer\Downloads\cosmetics product analysis\Screenshot\Dashboard 1.png
+<img width="1197" height="688" alt="Dashboard 1" src="https://github.com/user-attachments/assets/f7551a12-576a-4e6b-aee4-4aa7441d6eaf" />
 
 ---
 
@@ -129,7 +129,7 @@ C:\Users\gkeer\Downloads\cosmetics product analysis\Screenshot\Dashboard 1.png
 
 **Screenshot**
 
-C:\Users\gkeer\Downloads\cosmetics product analysis\Screenshot\Dashboard 2.png
+<img width="1180" height="661" alt="Dashboard 2" src="https://github.com/user-attachments/assets/04816ba7-3800-4354-9294-7a3fade390aa" />
 
 ---
 
@@ -154,8 +154,7 @@ C:\Users\gkeer\Downloads\cosmetics product analysis\Screenshot\Dashboard 2.png
 - Distribution of records across different chemical-count groups.
 
 **Screenshot**
-
-C:\Users\gkeer\Downloads\cosmetics product analysis\Screenshot\Dashboard 3.png
+<img width="1183" height="662" alt="Dashboard 3" src="https://github.com/user-attachments/assets/db1f97c7-821f-4172-9269-485934b574a3" />
 
 ---
 
@@ -179,8 +178,7 @@ C:\Users\gkeer\Downloads\cosmetics product analysis\Screenshot\Dashboard 3.png
 - Changes in most recently reported records across the selected years.
 
 **Screenshot**
-
-C:\Users\gkeer\Downloads\cosmetics product analysis\Screenshot\Dashboard 4.png
+<img width="1172" height="675" alt="Dashboard 4" src="https://github.com/user-attachments/assets/9da29f66-e031-4d52-b22c-693a5e1e8d53" />
 
 > **Adding screenshots:** Export each report page from Power BI as a PNG image. Create an `assets` folder in the repository and save each image using the exact filename shown above. GitHub will then render the images in this README.
 
