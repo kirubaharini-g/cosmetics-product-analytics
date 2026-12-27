@@ -100,9 +100,9 @@ The project contains four Power BI dashboard pages. The sections below document 
 - Leading product category.
 - Subcategory with the largest product count.
 
-**Screenshot**
-
-<img width="1197" height="688" alt="Dashboard 1" src="https://github.com/user-attachments/assets/f7551a12-576a-4e6b-aee4-4aa7441d6eaf" />
+**Screenshot*
+*
+<img width="1282" height="738" alt="Dashboard 1" src="https://github.com/user-attachments/assets/c0f16e00-f462-452d-af85-892ac5400c1a" />
 
 ---
 
@@ -129,7 +129,8 @@ The project contains four Power BI dashboard pages. The sections below document 
 
 **Screenshot**
 
-<img width="1180" height="661" alt="Dashboard 2" src="https://github.com/user-attachments/assets/04816ba7-3800-4354-9294-7a3fade390aa" />
+<img width="1251" height="701" alt="Dashboard 2" src="https://github.com/user-attachments/assets/87b6354d-2c9f-4c8f-b19f-494931ece54b" />
+
 
 ---
 
@@ -154,7 +155,8 @@ The project contains four Power BI dashboard pages. The sections below document 
 - Distribution of records across different chemical-count groups.
 
 **Screenshot**
-<img width="1183" height="662" alt="Dashboard 3" src="https://github.com/user-attachments/assets/db1f97c7-821f-4172-9269-485934b574a3" />
+<img width="1256" height="712" alt="dashboard 3" src="https://github.com/user-attachments/assets/8f775004-9f25-4c9c-968b-4c3527e6c5e2" />
+
 
 ---
 
@@ -178,7 +180,8 @@ The project contains four Power BI dashboard pages. The sections below document 
 - Changes in most recently reported records across the selected years.
 
 **Screenshot**
-<img width="1172" height="675" alt="Dashboard 4" src="https://github.com/user-attachments/assets/9da29f66-e031-4d52-b22c-693a5e1e8d53" />
+
+<img width="1247" height="725" alt="Dashboard 4" src="https://github.com/user-attachments/assets/567a689a-1eb2-4310-b70b-30cd713a348e" />
 
 ---
 
