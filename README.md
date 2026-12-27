@@ -102,7 +102,8 @@ The project contains four Power BI dashboard pages. The sections below document 
 
 **Screenshot*
 *
-<img width="1282" height="738" alt="Dashboard 1" src="https://github.com/user-attachments/assets/c0f16e00-f462-452d-af85-892ac5400c1a" />
+<img width="1257" height="722" alt="Dashboard 1" src="https://github.com/user-attachments/assets/f76e38fd-fb1b-47c9-b6ea-1965741d6b25" />
+
 
 ---
 
